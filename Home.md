@@ -2,7 +2,7 @@
 Welcome to the Oasis Mod Loader wiki!
 
 ### General
-To start using Oasis, you will first need to create a new Class Library project, and reference Assembly-CSharp.dll, OasisModLoader.dll, SMLHelper.dll, and UnityEngine.dll.
+To start using Oasis, you will first need to create a new Class Library project, and reference Assembly-CSharp.dll, OasisModLoader.dll, SMLHelper.dll, and UnityEngine.dll. All of these DLLs are available in Subnautica/Subnautica_Data/Managed folder.
 
 Add `using` tags at the top of the class. The most important ones are:
 ```csharp
@@ -39,6 +39,7 @@ public override void OnGameStart()
     OasisModLoader.Logging.Logger.Log("Hello World!");
 }
 ```
+This will add a Log Entry "Hello World!" in your SMLLog.log file (located in your Subnautica root folder).
 If you want to simplify the logging feature, all you have to do is add another `using` tag:
 ```csharp
 using Logger = OasisModLoader.Logging.Logger;
