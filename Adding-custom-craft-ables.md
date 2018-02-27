@@ -28,6 +28,6 @@ Congratulations, you have defined the ingredients! But you're not done yet! You 
 Alright, now we know where we'll add it. Now we need to formulate the **path**. From the above photo, we can see the path is `Resources/BasicMaterials`. At the end, we also need to add our TechType `name` (remember that? last tutorial), so at the end the path is `Resources/BasicMaterials/WarpCannon` (if your TechType name was WarpCannon). <br />
 Great, now we have out path too! Now we can easily add it to the Dictionary of `customCraftNodes`:
 ```csharp
-CustomCraftTree.customCraftNodes.Add("Resources/BasicMaterials/WarpCannon", techType);
+CraftTreePatcher.customCraftNodes.Add("Resources/BasicMaterials/WarpCannon", techType);
 ```
 Congratulations! If everything went right, you should have it appear on your Fabricator!
