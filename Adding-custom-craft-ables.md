@@ -5,7 +5,7 @@ The game does not handle all the crafting in a single file. In fact, there are m
 (By now, you should be getting the memo that nearly all of these type of setting up code is done in the `OnGameStart` method)
 First, you will need to define the ingredients. Subnautica uses a private class for that, known as `TechData`. Since it's private, we can't create a new instance of that class easily. But, Oasis has a helper class for that known as `TechDataHelper`. Create a new instance of that class and edit all of the fields to your liking! <br />
 
-The most important fields are `_craftAmount`, `_ingredients` and `_techType`.
+The most important fields are `_craftAmount`, `_ingredients` and `_techType`. <br />
 `_craftAmount` is the amount of items that will be crafted. For e.g., the value for Titanium is 4 (as 1 Metal Salvage gives you 4 Titanium) <br />
 `_ingredients` is a `List` of `IngredientHelper`s (also another helper class) that define its ingredients. <br />
 `_techType` is the `TechType` that `TechData` instance is linked to. <br />
