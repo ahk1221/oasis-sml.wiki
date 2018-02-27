@@ -40,7 +40,7 @@ public override void OnGameStart()
 }
 ```
 If you want to simplify the logging feature, all you have to do is add another `using` tag:
-```
+```csharp
 using Logger = OasisModLoader.Logging.Logger;
 ```
 And then, you can easily just call `Logger.Log()`:
