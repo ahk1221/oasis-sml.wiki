@@ -32,3 +32,22 @@ namespace YourModName
     }
 }
 ```
+To make sure your mod works, lets just add a simple log entry:
+```csharp
+public override void OnGameStart()
+{
+    OasisModLoader.Logging.Logger.Log("Hello World!");
+}
+```
+If you want to simplify the logging feature, all you have to do is add another `using` tag:
+```
+using Logger = OasisModLoader.Logging.Logger;
+```
+And then, you can easily just call `Logger.Log()`:
+```csharp
+public override void OnGameStart()
+{
+    Logger.Log("Hello World!");
+}
+```
+Happy modding!
